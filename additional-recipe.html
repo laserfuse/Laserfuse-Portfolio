@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Additional Recipe — laserfuse</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./index.html" aria-label="Accueil">
+        <img src="/laserfuse.jpg" alt="" width="44" height="44">
+      </a>
+      <nav class="navigation" aria-label="Navigation principale">
+        <a class="nav-button" href="./index.html">Accueil</a>
+        <a class="nav-button" href="./projets.html" aria-current="page">Projets</a>
+        <a class="nav-button" href="./informations.html">Informations</a>
+      </nav>
+    </header>
+    <main class="project-detail">
+      <h1>Additional Recipe</h1>
+      <section
+        class="project-gallery"
+        aria-label="Exemples de recettes ajoutées par Additional Recipe"
+        aria-roledescription="carrousel"
+        data-gallery
+      >
+        <div class="project-gallery__viewport">
+          <figure
+            class="project-gallery__slide is-active"
+            role="group"
+            aria-roledescription="diapositive"
+            aria-label="1 sur 3"
+            aria-hidden="false"
+            data-gallery-slide
+          >
+            <img
+              src="/additional-recipe-chainmail.png"
+              alt="Recette pour fabriquer un casque en mailles avec des pépites de fer."
+            >
+          </figure>
+          <figure
+            class="project-gallery__slide"
+            role="group"
+            aria-roledescription="diapositive"
+            aria-label="2 sur 3"
+            aria-hidden="true"
+            data-gallery-slide
+          >
+            <img
+              src="/additional-recipe-saddle.png"
+              alt="Recette Minecraft pour fabriquer une selle avec du cuir, une ficelle et une pépite de fer."
+            >
+          </figure>
+          <figure
+            class="project-gallery__slide"
+            role="group"
+            aria-roledescription="diapositive"
+            aria-label="3 sur 3"
+            aria-hidden="true"
+            data-gallery-slide
+          >
+            <img
+              src="/additional-recipe-elytra.png"
+              alt="Recette Minecraft pour fabriquer des élytres."
+            >
+          </figure>
+        </div>
+        <div class="project-gallery__toolbar">
+          <div class="project-gallery__indicators" role="group" aria-label="Choisir une image">
+            <button type="button" aria-label="Afficher le casque en mailles" aria-pressed="true" data-gallery-dot></button>
+            <button type="button" aria-label="Afficher la selle" aria-pressed="false" data-gallery-dot></button>
+            <button type="button" aria-label="Afficher les élytres" aria-pressed="false" data-gallery-dot></button>
+          </div>
+        </div>
+        <p class="visually-hidden" role="status" data-gallery-status></p>
+      </section>
+      <div class="project-overview">
+        <section class="project-overview__intro" aria-labelledby="project-overview-title">
+          <div class="project-overview__copy">
+            <p class="project-overview__eyebrow">Mod Minecraft Java — Forge</p>
+            <h2 id="project-overview-title">De nouvelles recettes pour les objets difficiles à obtenir</h2>
+            <p class="project-overview__lead">
+              Additional Recipe ajoute 23 recettes à des objets de Minecraft qui ne peuvent
+              normalement pas être fabriqués. Le mod est compatible avec Minecraft Java 1.20.1,
+              Forge et Just Enough Items (JEI).
+            </p>
+            <div class="project-overview__links">
+              <a class="project-overview__link project-overview__link--primary" href="https://modrinth.com/mod/additional-recipe">
+                Voir le mod sur Modrinth
+              </a>
+              <a class="project-overview__link" href="https://www.curseforge.com/minecraft/mc-mods/additional-recipe">
+                Voir le mod sur CurseForge
+              </a>
+            </div>
+          </div>
+          <img class="project-overview__logo" src="/additional-recipe-logo.png" alt="">
+        </section>
+
+        <section class="project-overview__section" aria-labelledby="project-features-title">
+          <h2 id="project-features-title">Quelques recettes ajoutées</h2>
+          <div class="project-overview__features">
+            <article class="project-overview__feature">
+              <h3>Équipement et exploration</h3>
+              <p>
+                Fabriquez notamment une selle, un trident, des élytres, un totem ou une
+                pomme dorée enchantée.
+              </p>
+            </article>
+            <article class="project-overview__feature">
+              <h3>Armures</h3>
+              <p>
+                Le mod ajoute les quatre pièces d’armure en mailles ainsi que les armures
+                pour chevaux en cuir, en fer, en or et en diamant.
+              </p>
+            </article>
+            <article class="project-overview__feature">
+              <h3>Blocs et objets utiles</h3>
+              <p>
+                Obtenez aussi des blocs de magma, de l’herbe, des toiles d’araignée, des
+                cloches, des bâtons de l’End et du lichen lumineux.
+              </p>
+            </article>
+            <article class="project-overview__feature">
+              <h3>Transformer certains objets</h3>
+              <p>
+                Faites cuire de la chair putréfiée pour obtenir du cuir ; la recette de
+                bloc de magma est sans forme.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="project-overview__section" aria-labelledby="project-steps-title">
+          <h2 id="project-steps-title">Installation et utilisation</h2>
+          <ol class="project-overview__steps">
+            <li>
+              <h3>Préparez Forge</h3>
+              <p>Utilisez une installation de Minecraft Java 1.20.1 avec Forge.</p>
+            </li>
+            <li>
+              <h3>Installez le mod</h3>
+              <p>Ajoutez le fichier du mod à votre installation ou à votre serveur Forge.</p>
+            </li>
+            <li>
+              <h3>Obtenez les objets en vanilla</h3>
+              <p>Retrouvez les nouvelles recettes en jeu, avec l’aide de JEI si installé.</p>
+            </li>
+          </ol>
+        </section>
+
+        <aside class="project-overview__disclosure" aria-labelledby="project-license-title">
+          <h2 id="project-license-title">Compatibilité et licence</h2>
+          <p>
+            Additional Recipe cible Minecraft Java 1.20.1 avec Forge et est distribué sous
+            licence MIT. Consultez la page Modrinth pour les fichiers et informations de
+            téléchargement.
+          </p>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p class="copyright">© 2026 laserfuse</p>
+      <nav class="footer-links" aria-label="Informations du site">
+        <a href="./licence.html">Licence CC BY-NC 4.0</a>
+        <a href="https://github.com/laserfuse/Laserfuse-Portfolio">GitHub</a>
+      </nav>
+    </footer>
+    <script type="module" src="./markdown-editor-carousel.js"></script>
+  </body>
+</html>

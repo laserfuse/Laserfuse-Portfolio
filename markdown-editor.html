@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Markdown Editor — laserfuse</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./index.html" aria-label="Accueil">
+        <img src="/laserfuse.jpg" alt="" width="44" height="44">
+      </a>
+      <nav class="navigation" aria-label="Navigation principale">
+        <a class="nav-button" href="./index.html">Accueil</a>
+        <a class="nav-button" href="./projets.html" aria-current="page">Projets</a>
+        <a class="nav-button" href="./informations.html">Informations</a>
+      </nav>
+    </header>
+    <main class="project-detail">
+      <h1><img src="/markdown-editor-logo.png" alt="Markdown Editor"></h1>
+      <section
+        class="project-gallery"
+        aria-label="Captures d’écran de Markdown Editor"
+        aria-roledescription="carrousel"
+        data-gallery
+      >
+        <div class="project-gallery__viewport">
+          <figure
+            class="project-gallery__slide is-active"
+            role="group"
+            aria-roledescription="diapositive"
+            aria-label="1 sur 3"
+            aria-hidden="false"
+            data-gallery-slide
+          >
+            <img
+              src="/markdown-editor-preview.png"
+              alt="Éditeur Markdown affichant le code et l’aperçu en direct d’un fichier README."
+            >
+          </figure>
+          <figure
+            class="project-gallery__slide"
+            role="group"
+            aria-roledescription="diapositive"
+            aria-label="2 sur 3"
+            aria-hidden="true"
+            data-gallery-slide
+          >
+            <img
+              src="/markdown-editor-badges.png"
+              alt="Générateur de badges README avec formulaire de personnalisation et galerie."
+            >
+          </figure>
+          <figure
+            class="project-gallery__slide"
+            role="group"
+            aria-roledescription="diapositive"
+            aria-label="3 sur 3"
+            aria-hidden="true"
+            data-gallery-slide
+          >
+            <img
+              src="/markdown-editor-guide.png"
+              alt="Guide Markdown présentant les syntaxes et leur rendu."
+            >
+          </figure>
+        </div>
+        <div class="project-gallery__toolbar">
+          <div class="project-gallery__indicators" role="group" aria-label="Choisir une image">
+            <button type="button" aria-label="Afficher l’éditeur" aria-pressed="true" data-gallery-dot></button>
+            <button type="button" aria-label="Afficher les badges" aria-pressed="false" data-gallery-dot></button>
+            <button type="button" aria-label="Afficher le guide Markdown" aria-pressed="false" data-gallery-dot></button>
+          </div>
+        </div>
+        <p class="visually-hidden" role="status" data-gallery-status></p>
+      </section>
+      <div class="project-overview">
+        <section class="project-overview__intro" aria-labelledby="project-overview-title">
+          <div class="project-overview__copy">
+            <p class="project-overview__eyebrow">Éditeur Markdown local</p>
+            <h2 id="project-overview-title">Rédiger et voir le résultat en direct</h2>
+            <p class="project-overview__lead">
+              Markdown Editor est une application web pour écrire des fichiers Markdown et
+              prévisualiser leur rendu dans une interface inspirée de GitHub. Le contenu est
+              traité dans le navigateur et n’est pas envoyé à un serveur.
+            </p>
+            <div class="project-overview__links">
+              <a class="project-overview__link project-overview__link--primary" href="https://markdown-editor.eu/">
+                Essayer Markdown Editor
+              </a>
+              <a class="project-overview__link" href="https://github.com/laserfuse/Markdown-Editor">
+                Voir le projet sur GitHub
+              </a>
+            </div>
+          </div>
+          <img class="project-overview__logo" src="/markdown-editor-mark.png" alt="">
+        </section>
+
+        <section class="project-overview__section" aria-labelledby="project-features-title">
+          <h2 id="project-features-title">Ce qu’il permet de faire</h2>
+          <div class="project-overview__features">
+            <article class="project-overview__feature">
+              <h3>Écrire avec un aperçu en direct</h3>
+              <p>
+                Rédigez votre Markdown et observez immédiatement son rendu. L’aperçu peut
+                aussi être agrandi en plein écran.
+              </p>
+            </article>
+            <article class="project-overview__feature">
+              <h3>Ouvrir et récupérer ses fichiers</h3>
+              <p>
+                Ouvrez un fichier Markdown avec le sélecteur de fichiers ou par glisser-déposer,
+                puis copiez le texte ou téléchargez-le en fichier README.md.
+              </p>
+            </article>
+            <article class="project-overview__feature">
+              <h3>Enrichir ses documents</h3>
+              <p>
+                Utilisez la coloration syntaxique, les tableaux, listes de tâches, alertes
+                GitHub, notes de bas de page et emojis.
+              </p>
+            </article>
+            <article class="project-overview__feature">
+              <h3>Ajouter des diagrammes et formules</h3>
+              <p>
+                Intégrez des diagrammes Mermaid et des formules mathématiques écrites en LaTeX.
+              </p>
+            </article>
+            <article class="project-overview__feature">
+              <h3>Créer et apprendre</h3>
+              <p>
+                Retrouvez un guide des syntaxes Markdown et une galerie pour consulter et
+                créer des badges README.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="project-overview__section" aria-labelledby="project-steps-title">
+          <h2 id="project-steps-title">Une utilisation simple</h2>
+          <ol class="project-overview__steps">
+            <li>
+              <h3>Écrivez</h3>
+              <p>Rédigez votre texte ou ouvrez un fichier Markdown existant.</p>
+            </li>
+            <li>
+              <h3>Prévisualisez</h3>
+              <p>Vérifiez le rendu au fur et à mesure dans l’aperçu en direct.</p>
+            </li>
+            <li>
+              <h3>Récupérez votre README</h3>
+              <p>Copiez le contenu ou téléchargez-le pour l’utiliser dans votre projet.</p>
+            </li>
+          </ol>
+        </section>
+
+        <aside class="project-overview__disclosure" aria-labelledby="project-ai-note-title">
+          <h2 id="project-ai-note-title">À propos de son développement</h2>
+          <p>
+            Des outils d’intelligence artificielle ont été utilisés pendant le développement de
+            Markdown Editor. J’apprends encore la programmation, et cette aide a fait partie de
+            mon parcours pour créer cet outil. Je le propose gratuitement et sans publicité.
+            Si l’utilisation de l’IA vous dérange ou vous empêche d’utiliser l’outil, j’en suis
+            désolé et je comprends votre réserve.
+          </p>
+        </aside>
+
+        <aside class="project-overview__maintenance" aria-labelledby="project-maintenance-title">
+          <h2 id="project-maintenance-title">État du projet et maintenance</h2>
+          <p>
+            À mes yeux, Markdown Editor est maintenant terminé : je ne prévois pas de nouvelles
+            mises à jour majeures. Je continuerai toutefois à le maintenir et à corriger les
+            bugs aussi longtemps que possible. Ma décision sur les évolutions pourrait changer
+            à l’avenir, mais je compte poursuivre cette maintenance. Si un événement m’en
+            empêchait, je ne pourrais plus la garantir.
+          </p>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p class="copyright">© 2026 laserfuse</p>
+      <nav class="footer-links" aria-label="Informations du site">
+        <a href="./licence.html">Licence CC BY-NC 4.0</a>
+        <a href="https://github.com/laserfuse/Laserfuse-Portfolio">GitHub</a>
+      </nav>
+    </footer>
+    <script type="module" src="./markdown-editor-carousel.js"></script>
+  </body>
+</html>

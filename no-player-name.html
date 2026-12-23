@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>No Player Name — laserfuse</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./index.html" aria-label="Accueil">
+        <img src="/laserfuse.jpg" alt="" width="44" height="44">
+      </a>
+      <nav class="navigation" aria-label="Navigation principale">
+        <a class="nav-button" href="./index.html">Accueil</a>
+        <a class="nav-button" href="./projets.html" aria-current="page">Projets</a>
+        <a class="nav-button" href="./informations.html">Informations</a>
+      </nav>
+    </header>
+    <main class="project-detail">
+      <h1>No Player Name</h1>
+      <div class="project-overview">
+        <div class="project-video">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/375SDr534M8"
+            title="Présentation de No Player Name 1.0"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <section class="project-overview__intro" aria-labelledby="project-overview-title">
+          <div class="project-overview__copy">
+            <p class="project-overview__eyebrow">Plugin Minecraft — Bukkit / Paper</p>
+            <h2 id="project-overview-title">Contrôler l’affichage des pseudos</h2>
+            <p class="project-overview__lead">
+              No Player Name permet à l’opérateur du serveur de choisir si les noms au-dessus
+              des personnages sont affichés ou masqués, avec les commandes
+              <code>/playername on</code> et <code>/playername off</code>. Ce réglage est
+              enregistré et conservé après le redémarrage du serveur.
+            </p>
+            <div class="project-overview__links">
+              <a class="project-overview__link project-overview__link--primary" href="https://modrinth.com/plugin/no-player-name">
+                Voir le plugin sur Modrinth
+              </a>
+              <a class="project-overview__link" href="https://www.curseforge.com/minecraft/bukkit-plugins/noplayername">
+                Voir le plugin sur CurseForge
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section class="project-overview__section" aria-labelledby="project-features-title">
+          <h2 id="project-features-title">Fonctionnalités</h2>
+          <div class="project-overview__features">
+            <article class="project-overview__feature">
+              <h3>Contrôle de l’affichage</h3>
+              <p>
+                L’opérateur du serveur active ou désactive l’affichage des pseudos avec
+                <code>/playername on</code> ou <code>/playername off</code>.
+              </p>
+            </article>
+            <article class="project-overview__feature">
+              <h3>Réglage persistant</h3>
+              <p>
+                Le choix de l’opérateur est conservé automatiquement, y compris après un
+                redémarrage du serveur.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <aside class="project-overview__disclosure" aria-labelledby="project-compatibility-title">
+          <h2 id="project-compatibility-title">Compatibilité et licence</h2>
+          <p>
+            Le plugin fonctionne côté serveur avec Bukkit ou Paper pour les versions de
+            Minecraft Java 1.20 à 1.21.10. Il est distribué sous licence LGPL-3.0-only.
+          </p>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p class="copyright">© 2026 laserfuse</p>
+      <nav class="footer-links" aria-label="Informations du site">
+        <a href="./licence.html">Licence CC BY-NC 4.0</a>
+        <a href="https://github.com/laserfuse/Laserfuse-Portfolio">GitHub</a>
+      </nav>
+    </footer>
+  </body>
+</html>

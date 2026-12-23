@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Easy Maintenance — laserfuse</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./index.html" aria-label="Accueil">
+        <img src="/laserfuse.jpg" alt="" width="44" height="44">
+      </a>
+      <nav class="navigation" aria-label="Navigation principale">
+        <a class="nav-button" href="./index.html">Accueil</a>
+        <a class="nav-button" href="./projets.html" aria-current="page">Projets</a>
+        <a class="nav-button" href="./informations.html">Informations</a>
+      </nav>
+    </header>
+    <main class="project-detail">
+      <h1><img src="/easy-maintenance-logo.png" alt="Easy Maintenance"></h1>
+      <section
+        class="project-gallery"
+        aria-label="Captures d’écran d’Easy Maintenance"
+        aria-roledescription="carrousel"
+        data-gallery
+      >
+        <div class="project-gallery__viewport">
+          <figure
+            class="project-gallery__slide is-active"
+            role="group"
+            aria-roledescription="diapositive"
+            aria-label="1 sur 5"
+            aria-hidden="false"
+            data-gallery-slide
+          >
+            <img
+              src="/easy-maintenance-preview.png"
+              alt="Accueil d’Easy Maintenance présentant les informations système, l’espace disque et les outils de maintenance."
+            >
+          </figure>
+          <figure
+            class="project-gallery__slide"
+            role="group"
+            aria-roledescription="diapositive"
+            aria-label="2 sur 5"
+            aria-hidden="true"
+            data-gallery-slide
+          >
+            <img
+              src="/easy-maintenance-system-info.png"
+              alt="Écran des informations système avec des graphiques d’utilisation du processeur et de la mémoire."
+            >
+          </figure>
+          <figure
+            class="project-gallery__slide"
+            role="group"
+            aria-roledescription="diapositive"
+            aria-label="3 sur 5"
+            aria-hidden="true"
+            data-gallery-slide
+          >
+            <img
+              src="/easy-maintenance-disk-space.png"
+              alt="Vue de l’espace total, utilisé et libre pour plusieurs disques."
+            >
+          </figure>
+          <figure
+            class="project-gallery__slide"
+            role="group"
+            aria-roledescription="diapositive"
+            aria-label="4 sur 5"
+            aria-hidden="true"
+            data-gallery-slide
+          >
+            <img
+              src="/easy-maintenance-tools.png"
+              alt="Outils de maintenance Windows pour le nettoyage, les vérifications système, le réseau et la batterie."
+            >
+          </figure>
+          <figure
+            class="project-gallery__slide"
+            role="group"
+            aria-roledescription="diapositive"
+            aria-label="5 sur 5"
+            aria-hidden="true"
+            data-gallery-slide
+          >
+            <img
+              src="/easy-maintenance-software.png"
+              alt="Liste de logiciels installés avec recherche, pagination et commandes de désinstallation."
+            >
+          </figure>
+        </div>
+        <div class="project-gallery__toolbar">
+          <div class="project-gallery__indicators" role="group" aria-label="Choisir une image">
+            <button type="button" aria-label="Afficher l’accueil" aria-pressed="true" data-gallery-dot></button>
+            <button type="button" aria-label="Afficher les informations système" aria-pressed="false" data-gallery-dot></button>
+            <button type="button" aria-label="Afficher l’espace disque" aria-pressed="false" data-gallery-dot></button>
+            <button type="button" aria-label="Afficher les outils de maintenance" aria-pressed="false" data-gallery-dot></button>
+            <button type="button" aria-label="Afficher les logiciels installés" aria-pressed="false" data-gallery-dot></button>
+          </div>
+        </div>
+        <p class="visually-hidden" role="status" data-gallery-status></p>
+      </section>
+      <div class="project-overview">
+        <section class="project-overview__intro" aria-labelledby="project-overview-title">
+          <div class="project-overview__copy">
+            <p class="project-overview__eyebrow">Outil Windows de diagnostic et de maintenance</p>
+            <h2 id="project-overview-title">Les principaux outils Windows réunis dans une interface</h2>
+            <p class="project-overview__lead">
+              Easy Maintenance rassemble des fonctions de diagnostic et de maintenance de
+              Windows dans une interface unique. Créé dans le cadre d’un travail de fin
+              d’études, le projet continue d’évoluer et d’être maintenu.
+            </p>
+            <div class="project-overview__links">
+              <a class="project-overview__link project-overview__link--primary" href="https://github.com/laserfuse/EasyMaintenance">
+                Voir le dépôt GitHub
+              </a>
+            </div>
+          </div>
+          <img class="project-overview__logo" src="/easy-maintenance-mark.png" alt="">
+        </section>
+
+        <section class="project-overview__section" aria-labelledby="project-features-title">
+          <h2 id="project-features-title">Les outils de l’application</h2>
+          <div class="project-overview__features">
+            <article class="project-overview__feature">
+              <h3>Informations système</h3>
+              <p>
+                Consultez les caractéristiques du PC et suivez en direct l’utilisation du
+                processeur et de la mémoire vive.
+              </p>
+            </article>
+            <article class="project-overview__feature">
+              <h3>Espace disque</h3>
+              <p>
+                Visualisez l’espace total, utilisé et libre pour chacun des disques.
+              </p>
+            </article>
+            <article class="project-overview__feature">
+              <h3>Maintenance Windows</h3>
+              <p>
+                Accédez à des actions de nettoyage, de vérification système, de diagnostic
+                réseau et à d’autres outils Windows.
+              </p>
+            </article>
+            <article class="project-overview__feature">
+              <h3>Historique et rapports</h3>
+              <p>
+                Les rubriques dédiées permettent de retrouver l’historique et les rapports
+                de l’application.
+              </p>
+            </article>
+            <article class="project-overview__feature">
+              <h3>Logiciels</h3>
+              <p>
+                Recherchez les logiciels classiques installés sous Windows et lancez leur
+                désinstallation depuis l’application.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="project-overview__section" aria-labelledby="project-steps-title">
+          <h2 id="project-steps-title">Une interface centralisée</h2>
+          <ol class="project-overview__steps">
+            <li>
+              <h3>Choisissez une rubrique</h3>
+              <p>Ouvrez les informations système, l’espace disque ou une autre section du menu.</p>
+            </li>
+            <li>
+              <h3>Consultez les outils</h3>
+              <p>Accédez aux informations et aux actions proposées dans la section choisie.</p>
+            </li>
+            <li>
+              <h3>Suivez l’application</h3>
+              <p>Retrouvez les rubriques d’historique et de rapport depuis le menu principal.</p>
+            </li>
+          </ol>
+        </section>
+
+        <aside class="project-overview__disclosure" aria-labelledby="project-ai-note-title">
+          <h2 id="project-ai-note-title">À propos de son développement</h2>
+          <p>
+            Des outils d’intelligence artificielle ont été utilisés pendant le développement
+            d’Easy Maintenance. J’apprends encore la programmation, et cette aide a fait partie
+            de mon parcours pour créer cet outil. Je le propose gratuitement et sans publicité.
+            Si l’utilisation de l’IA vous dérange ou vous empêche d’utiliser l’outil, j’en suis
+            désolé et je comprends votre réserve.
+          </p>
+        </aside>
+
+        <aside class="project-overview__maintenance" aria-labelledby="project-maintenance-title">
+          <h2 id="project-maintenance-title">État du projet et maintenance</h2>
+          <p>
+            Easy Maintenance est en cours de développement. Certaines fonctionnalités peuvent
+            être incomplètes ou ne pas fonctionner correctement. La capture montre une version
+            plus récente que celle actuellement publiée sur GitHub ; le dépôt sera mis à jour
+            lorsque cette version sera prête.
+          </p>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p class="copyright">© 2026 laserfuse</p>
+      <nav class="footer-links" aria-label="Informations du site">
+        <a href="./licence.html">Licence CC BY-NC 4.0</a>
+        <a href="https://github.com/laserfuse/Laserfuse-Portfolio">GitHub</a>
+      </nav>
+    </footer>
+    <script type="module" src="./markdown-editor-carousel.js"></script>
+  </body>
+</html>

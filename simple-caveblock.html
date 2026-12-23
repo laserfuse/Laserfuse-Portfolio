@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Simple Caveblock — laserfuse</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./index.html" aria-label="Accueil">
+        <img src="/laserfuse.jpg" alt="" width="44" height="44">
+      </a>
+      <nav class="navigation" aria-label="Navigation principale">
+        <a class="nav-button" href="./index.html">Accueil</a>
+        <a class="nav-button" href="./projets.html" aria-current="page">Projets</a>
+        <a class="nav-button" href="./informations.html">Informations</a>
+      </nav>
+    </header>
+    <main class="project-detail">
+      <h1>Simple Caveblock</h1>
+      <section
+        class="project-gallery"
+        aria-label="Images de Simple Caveblock"
+        aria-roledescription="carrousel"
+        data-gallery
+      >
+        <div class="project-gallery__viewport">
+          <figure
+            class="project-gallery__slide is-active"
+            role="group"
+            aria-roledescription="diapositive"
+            aria-label="1 sur 2"
+            aria-hidden="false"
+            data-gallery-slide
+          >
+            <img
+              src="/simple-caveblock-preview.png"
+              alt="Vue à travers le Caveblock sur une construction Minecraft."
+            >
+          </figure>
+          <figure
+            class="project-gallery__slide"
+            role="group"
+            aria-roledescription="diapositive"
+            aria-label="2 sur 2"
+            aria-hidden="true"
+            data-gallery-slide
+          >
+            <img
+              src="/simple-caveblock-recipe.png"
+              alt="Recette de fabrication du Caveblock avec huit blocs de verre et une étoile du Nether."
+            >
+          </figure>
+        </div>
+        <div class="project-gallery__toolbar">
+          <div class="project-gallery__indicators" role="group" aria-label="Choisir une image">
+            <button type="button" aria-label="Afficher l’aperçu en jeu" aria-pressed="true" data-gallery-dot></button>
+            <button type="button" aria-label="Afficher la recette" aria-pressed="false" data-gallery-dot></button>
+          </div>
+        </div>
+        <p class="visually-hidden" role="status" data-gallery-status></p>
+      </section>
+      <div class="project-overview">
+        <section class="project-overview__intro" aria-labelledby="project-overview-title">
+          <div class="project-overview__copy">
+            <p class="project-overview__eyebrow">Mod Minecraft Java — Forge</p>
+            <h2 id="project-overview-title">Un bloc pour voir à travers les blocs</h2>
+            <p class="project-overview__lead">
+              Simple Caveblock ajoute un seul objet à Minecraft : le Caveblock, qui permet
+              de voir à travers les blocs. Le mod est conçu principalement pour les serveurs
+              de factions et fonctionne côté serveur avec Minecraft Java 1.12.2 et 1.20.1.
+            </p>
+            <div class="project-overview__links">
+              <a class="project-overview__link project-overview__link--primary" href="https://modrinth.com/mod/simple-caveblock">
+                Voir le mod sur Modrinth
+              </a>
+              <a class="project-overview__link" href="https://www.curseforge.com/minecraft/mc-mods/simple-caveblock">
+                Voir le mod sur CurseForge
+              </a>
+            </div>
+          </div>
+          <img class="project-overview__logo" src="/simple-caveblock-logo.png" alt="">
+        </section>
+
+        <section class="project-overview__section" aria-labelledby="project-features-title">
+          <h2 id="project-features-title">Fonctionnement</h2>
+          <div class="project-overview__features">
+            <article class="project-overview__feature">
+              <h3>Le Caveblock</h3>
+              <p>
+                Un bloc spécial qui permet de voir à travers les blocs autour de lui.
+              </p>
+            </article>
+            <article class="project-overview__feature">
+              <h3>Une recette dédiée</h3>
+              <p>
+                Le mod ajoute une recette de fabrication pour obtenir le Caveblock en jeu.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <aside class="project-overview__disclosure" aria-labelledby="project-status-title">
+          <h2 id="project-status-title">Projet archivé</h2>
+          <p>
+            Simple Caveblock n’est plus maintenu. Le mod est distribué sous licence MIT et
+            nécessite Forge côté serveur. Les versions disponibles ciblent Minecraft Java
+            1.12.2 et 1.20.1.
+          </p>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p class="copyright">© 2026 laserfuse</p>
+      <nav class="footer-links" aria-label="Informations du site">
+        <a href="./licence.html">Licence CC BY-NC 4.0</a>
+        <a href="https://github.com/laserfuse/Laserfuse-Portfolio">GitHub</a>
+      </nav>
+    </footer>
+    <script type="module" src="./markdown-editor-carousel.js"></script>
+  </body>
+</html>

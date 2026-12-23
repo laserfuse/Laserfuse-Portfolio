@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Yomu — laserfuse</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./index.html" aria-label="Accueil">
+        <img src="/laserfuse.jpg" alt="" width="44" height="44">
+      </a>
+      <nav class="navigation" aria-label="Navigation principale">
+        <a class="nav-button" href="./index.html">Accueil</a>
+        <a class="nav-button" href="./projets.html" aria-current="page">Projets</a>
+        <a class="nav-button" href="./informations.html">Informations</a>
+      </nav>
+    </header>
+    <main class="project-detail">
+      <h1><img src="/yomu-logo.png" alt="Yomu"></h1>
+      <section
+        class="project-gallery"
+        aria-label="Captures d’écran de Yomu"
+        aria-roledescription="carrousel"
+        data-gallery
+      >
+        <div class="project-gallery__viewport">
+          <figure
+            class="project-gallery__slide is-active"
+            role="group"
+            aria-roledescription="diapositive"
+            aria-label="1 sur 2"
+            aria-hidden="false"
+            data-gallery-slide
+          >
+            <img
+              src="/yomu-library-preview.png"
+              alt="Collection Yomu avec sa liste de chapitres et les informations de lecture."
+            >
+          </figure>
+          <figure
+            class="project-gallery__slide"
+            role="group"
+            aria-roledescription="diapositive"
+            aria-label="2 sur 3"
+            aria-hidden="true"
+            data-gallery-slide
+          >
+            <img
+              src="/yomu-settings-preview.png"
+              alt="Paramètres Yomu pour les mises à jour, la langue de l’interface et les raccourcis clavier."
+            >
+          </figure>
+          <figure
+            class="project-gallery__slide"
+            role="group"
+            aria-roledescription="diapositive"
+            aria-label="3 sur 3"
+            aria-hidden="true"
+            data-gallery-slide
+          >
+            <img
+              src="/yomu-card-preview.png"
+              alt="Bibliothèque Yomu affichant les collections et la section de reprise de lecture."
+            >
+          </figure>
+        </div>
+        <div class="project-gallery__toolbar">
+          <div class="project-gallery__indicators" role="group" aria-label="Choisir une image">
+            <button type="button" aria-label="Afficher une collection" aria-pressed="true" data-gallery-dot></button>
+            <button type="button" aria-label="Afficher les paramètres" aria-pressed="false" data-gallery-dot></button>
+            <button type="button" aria-label="Afficher la bibliothèque" aria-pressed="false" data-gallery-dot></button>
+          </div>
+        </div>
+        <p class="visually-hidden" role="status" data-gallery-status></p>
+      </section>
+      <div class="project-overview">
+        <section class="project-overview__intro" aria-labelledby="project-overview-title">
+          <div class="project-overview__copy">
+            <p class="project-overview__eyebrow">Bibliothèque personnelle Windows</p>
+            <h2 id="project-overview-title">Organiser et lire ses mangas et manhwas sur son PC</h2>
+            <p class="project-overview__lead">
+              Yomu est une application Windows qui permet de ranger et lire ses mangas et
+              manhwas depuis un dossier local. Les chapitres restent sur l’ordinateur et
+              peuvent être importés depuis des fichiers ou un dossier.
+            </p>
+            <div class="project-overview__links">
+              <a class="project-overview__link project-overview__link--primary" href="https://github.com/laserfuse/Yomu">
+                Voir Yomu sur GitHub
+              </a>
+            </div>
+          </div>
+          <img class="project-overview__logo" src="/yomu-mark.png" alt="">
+        </section>
+
+        <section class="project-overview__section" aria-labelledby="project-features-title">
+          <h2 id="project-features-title">Ce qu’il permet de faire</h2>
+          <div class="project-overview__features">
+            <article class="project-overview__feature">
+              <h3>Créer sa bibliothèque</h3>
+              <p>
+                Organisez vos œuvres en collections avec un titre, une couverture, un type
+                (manga ou manhwa) et un statut de lecture.
+              </p>
+            </article>
+            <article class="project-overview__feature">
+              <h3>Lire plusieurs formats</h3>
+              <p>
+                Ouvrez des chapitres PDF, CBZ ou EPUB. La lecture manga peut se faire en
+                double page, tandis que le défilement vertical est disponible pour les manhwas en PDF.
+              </p>
+            </article>
+            <article class="project-overview__feature">
+              <h3>Importer et organiser</h3>
+              <p>
+                Ajoutez des chapitres, importez un dossier avec ses sous-dossiers ou déposez
+                vos fichiers dans une collection. Yomu repère les doublons exacts lors de l’ajout.
+              </p>
+            </article>
+            <article class="project-overview__feature">
+              <h3>Retrouver sa lecture</h3>
+              <p>
+                Reprenez à la dernière page ou position mémorisée, recherchez et filtrez
+                les collections, puis triez les chapitres selon vos besoins.
+              </p>
+            </article>
+            <article class="project-overview__feature">
+              <h3>Sauvegarder et transférer</h3>
+              <p>
+                Transférez une collection avec une archive ZIP ou sauvegardez et restaurez
+                toute la bibliothèque dans un nouveau dossier.
+              </p>
+            </article>
+            <article class="project-overview__feature">
+              <h3>Choisir ses réglages</h3>
+              <p>
+                Utilisez l’interface en français ou en anglais, personnalisez les raccourcis
+                et choisissez quand télécharger et installer une mise à jour.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="project-overview__section" aria-labelledby="project-steps-title">
+          <h2 id="project-steps-title">Une utilisation simple</h2>
+          <ol class="project-overview__steps">
+            <li>
+              <h3>Créez une collection</h3>
+              <p>Choisissez un titre, une couverture et le type de collection : manga ou manhwa.</p>
+            </li>
+            <li>
+              <h3>Ajoutez vos chapitres</h3>
+              <p>Importez des fichiers PDF, CBZ ou EPUB, un dossier, ou déposez-les dans la collection.</p>
+            </li>
+            <li>
+              <h3>Lisez à votre rythme</h3>
+              <p>Ouvrez un chapitre et retrouvez votre progression lors de votre prochaine lecture.</p>
+            </li>
+          </ol>
+        </section>
+
+        <aside class="project-overview__disclosure" aria-labelledby="project-ai-note-title">
+          <h2 id="project-ai-note-title">À propos de son développement</h2>
+          <p>
+            Des outils d’intelligence artificielle ont été utilisés pendant le développement de
+            Yomu. J’apprends encore la programmation, et cette aide a fait partie de mon parcours
+            pour créer cet outil. Je le propose gratuitement et sans publicité. Si l’utilisation
+            de l’IA vous dérange ou vous empêche d’utiliser l’outil, j’en suis désolé et je
+            comprends votre réserve.
+          </p>
+        </aside>
+
+        <aside class="project-overview__maintenance" aria-labelledby="project-maintenance-title">
+          <h2 id="project-maintenance-title">État du projet et maintenance</h2>
+          <p>
+            Yomu continue d’évoluer : sa feuille de route prévoit de nouvelles options pour
+            la lecture, la bibliothèque et l’interface. L’application permet de vérifier les
+            mises à jour dans ses paramètres et de choisir quand les télécharger et les installer.
+          </p>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p class="copyright">© 2026 laserfuse</p>
+      <nav class="footer-links" aria-label="Informations du site">
+        <a href="./licence.html">Licence CC BY-NC 4.0</a>
+        <a href="https://github.com/laserfuse/Laserfuse-Portfolio">GitHub</a>
+      </nav>
+    </footer>
+    <script type="module" src="./markdown-editor-carousel.js"></script>
+  </body>
+</html>
