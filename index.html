@@ -5,17 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" type="image/x-icon" href="/laserfuse.ico">
     <title>Accueil — laserfuse</title>
-    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="/style.css">
   </head>
   <body>
     <header class="topbar">
-      <a class="brand" href="./index.html" aria-label="Accueil">
+      <a class="brand" href="/" aria-label="Accueil">
         <img src="/laserfuse.jpg" alt="" width="44" height="44">
       </a>
       <nav class="navigation" aria-label="Navigation principale">
-        <a class="nav-button" href="./index.html" aria-current="page">Accueil</a>
-        <a class="nav-button" href="./projets.html">Projets</a>
-        <a class="nav-button" href="./informations.html">Informations</a>
+        <a class="nav-button" href="/" aria-current="page">Accueil</a>
+        <a class="nav-button" href="/projets/">Projets</a>
+        <a class="nav-button" href="/informations/">Informations</a>
       </nav>
     </header>
     <main class="home-page">
@@ -41,6 +41,14 @@
           cette démarche : elle m’aide à créer plus rapidement des logiciels, des sites web
           et des projets plus ambitieux, tout en continuant à progresser.
         </p>
+        <div class="home-intro__ai">
+          <h2>L’IA et mes projets</h2>
+          <p>
+            Je m’engage à ce que tous les outils, logiciels, sites web et autres projets pour
+            lesquels l’IA a été utilisée au cours du développement restent gratuits et sans
+            publicité.
+          </p>
+        </div>
         <div class="home-intro__passions">
           <h2>Mes passions</h2>
           <p>
@@ -66,13 +74,12 @@
           <span>projets à mon actif</span>
         </div>
         <div class="home-github__content">
-          <h2 id="home-github-title">Retrouve-moi sur GitHub</h2>
+          <h2 id="home-github-title">Mes informations</h2>
           <p>
-            Découvre mes projets, explore leur code et suis leur évolution sur mon profil
-            GitHub.
+            Retrouve mes profils et mes moyens de contact sur la page Informations.
           </p>
-          <a class="project-overview__link project-overview__link--primary" href="https://github.com/laserfuse">
-            Voir mon profil GitHub
+          <a class="project-overview__link project-overview__link--primary" href="/informations/">
+            Voir mes informations
           </a>
         </div>
       </section>
@@ -81,30 +88,30 @@
         <div class="home-logo-marquee">
           <div class="home-logo-marquee__track">
             <div class="home-logo-marquee__group">
-              <a class="home-logo-marquee__item" href="./easy-maintenance.html" aria-label="Voir le projet Easy Maintenance">
+              <a class="home-logo-marquee__item" href="/projets/easy-maintenance/" aria-label="Voir le projet Easy Maintenance">
                 <img src="/easy-maintenance-logo.png" alt="">
               </a>
-              <a class="home-logo-marquee__item" href="./yomu.html" aria-label="Voir le projet Yomu">
+              <a class="home-logo-marquee__item" href="/projets/yomu/" aria-label="Voir le projet Yomu">
                 <img src="/yomu-logo.png" alt="">
               </a>
-              <a class="home-logo-marquee__item" href="./gif-studio.html" aria-label="Voir le projet Gif Studio">
+              <a class="home-logo-marquee__item" href="/projets/gif-studio/" aria-label="Voir le projet Gif Studio">
                 <img src="/gif-studio-logo.png" alt="">
               </a>
-              <a class="home-logo-marquee__item" href="./markdown-editor.html" aria-label="Voir le projet Markdown Editor">
+              <a class="home-logo-marquee__item" href="/projets/markdown-editor/" aria-label="Voir le projet Markdown Editor">
                 <img src="/markdown-editor-logo.png" alt="">
               </a>
             </div>
-            <div class="home-logo-marquee__group" aria-hidden="true" inert>
-              <a class="home-logo-marquee__item" href="./easy-maintenance.html" tabindex="-1">
+            <div class="home-logo-marquee__group" aria-hidden="true">
+              <a class="home-logo-marquee__item" href="/projets/easy-maintenance/" tabindex="-1">
                 <img src="/easy-maintenance-logo.png" alt="">
               </a>
-              <a class="home-logo-marquee__item" href="./yomu.html" tabindex="-1">
+              <a class="home-logo-marquee__item" href="/projets/yomu/" tabindex="-1">
                 <img src="/yomu-logo.png" alt="">
               </a>
-              <a class="home-logo-marquee__item" href="./gif-studio.html" tabindex="-1">
+              <a class="home-logo-marquee__item" href="/projets/gif-studio/" tabindex="-1">
                 <img src="/gif-studio-logo.png" alt="">
               </a>
-              <a class="home-logo-marquee__item" href="./markdown-editor.html" tabindex="-1">
+              <a class="home-logo-marquee__item" href="/projets/markdown-editor/" tabindex="-1">
                 <img src="/markdown-editor-logo.png" alt="">
               </a>
             </div>
@@ -115,9 +122,10 @@
     <footer class="site-footer">
       <p class="copyright">© 2026 laserfuse</p>
       <nav class="footer-links" aria-label="Informations du site">
-        <a href="./licence.html">Licence CC BY-NC 4.0</a>
+        <a href="/licence/">Licence CC BY-NC 4.0</a>
         <a href="https://github.com/laserfuse/Laserfuse-Portfolio">GitHub</a>
       </nav>
     </footer>
+    <script type="module" src="/background-particles.js"></script>
   </body>
 </html>
