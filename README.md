@@ -11,6 +11,10 @@ Site portfolio personnel présentant mes projets et mes moyens de contact, dans 
 
 Les pages de projet présentent notamment Easy Maintenance, Yomu, Gif Studio, Markdown Editor, Additional Recipe, No Player Name et Simple Caveblock.
 
+## Utilisation de l’intelligence artificielle
+
+Des outils d’intelligence artificielle ont été utilisés pendant le développement de cet outil. Si cela vous freine dans son utilisation, j’en suis désolé et je comprends votre réserve.
+
 ## Technologies
 
 - HTML, CSS et JavaScript
