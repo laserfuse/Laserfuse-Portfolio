@@ -13,7 +13,7 @@ Les pages de projet présentent notamment Easy Maintenance, Yomu, Gif Studio, Ma
 
 ## Utilisation de l’intelligence artificielle
 
-Des outils d’intelligence artificielle ont été utilisés pendant le développement de cet outil. Si cela vous freine dans son utilisation, j’en suis désolé et je comprends votre réserve.
+Des outils d’intelligence artificielle ont été utilisés pendant le développement de ce site. Si cela vous freine dans son utilisation, j’en suis désolé et je comprends votre réserve.
 
 ## Technologies
 
